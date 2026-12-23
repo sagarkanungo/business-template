@@ -45,6 +45,11 @@
     grid-template-columns: 1fr 1fr;
     gap: 5rem;
   }
+  .split--text-only {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 900px;
+    margin-inline: auto;
+  }
   .split--reverse .split__media {
     order: 2;
   }

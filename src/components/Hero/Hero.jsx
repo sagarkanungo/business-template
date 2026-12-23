@@ -5,11 +5,17 @@ import "./Hero.css";
 
 /** Home page hero. All content comes from homeConfig.hero. */
 function Hero({ data }) {
-  const { eyebrow, title, titleHighlight, description, primaryCta, secondaryCta, image, imageAlt, trust } = data;
+  const { eyebrow, title, titleHighlight, description, primaryCta, secondaryCta, image, imageAlt, trust, backgroundImage } = data;
+  const heroStyle = backgroundImage
+    ? { "--hero-background-image": `url("${assetUrl(backgroundImage)}")` }
+    : undefined;
 
   return (
-    <section className="hero">
-      <div className="container hero__inner">
+    <section
+      className={`hero ${image ? "" : "hero--text-only"} ${backgroundImage ? "hero--background" : ""}`}
+      style={heroStyle}
+    >
+      <div className={`container hero__inner ${image ? "" : "hero__inner--text-only"}`}>
         <div className="hero__content">
           {eyebrow && <span className="eyebrow">{eyebrow}</span>}
           <h1 className="hero__title">
@@ -22,20 +28,22 @@ function Hero({ data }) {
           </div>
         </div>
 
-        <div className="hero__media">
-          <img src={assetUrl(image)} alt={imageAlt} width="1000" height="1200" fetchPriority="high" />
-          {trust && (
-            <div className="hero__trust">
-              <span className="hero__trust-icon">
-                <Icon name="star" />
-              </span>
-              <div>
-                <strong>{trust.value}</strong>
-                <span>{trust.label}</span>
+        {image && (
+          <div className="hero__media">
+            <img src={assetUrl(image)} alt={imageAlt} width="1000" height="1200" fetchPriority="high" />
+            {trust && (
+              <div className="hero__trust">
+                <span className="hero__trust-icon">
+                  <Icon name="star" />
+                </span>
+                <div>
+                  <strong>{trust.value}</strong>
+                  <span>{trust.label}</span>
+                </div>
               </div>
-            </div>
-          )}
-        </div>
+            )}
+          </div>
+        )}
       </div>
     </section>
   );

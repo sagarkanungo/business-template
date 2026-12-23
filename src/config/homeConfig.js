@@ -4,110 +4,77 @@
  */
 const homeConfig = {
   hero: {
-    eyebrow: "Interior Design Studio · Indore",
-    title: "Spaces that feel",
-    titleHighlight: "unmistakably yours",
+    eyebrow: "Valuation · Loss assessment · Planning",
+    title: "Trusted expertise in",
+    titleHighlight: "property valuation",
+    backgroundImage: "/images/hero/Sunset Skyline with Glass Towers.png",
     description:
-      "We design homes and workplaces that are calm, characterful and built for everyday life — handled end to end by one dedicated team.",
-    primaryCta: { label: "Book a Free Consultation", path: "/contact" },
-    secondaryCta: { label: "View Our Work", path: "/gallery" },
-    image: "/images/hero/hero-main.svg",
-    imageAlt: "A bright, modern living room designed by the studio",
-    trust: { value: "4.9/5", label: "Rated by 300+ happy clients" },
+      "Innoventure Consulting Pvt. Ltd. provides valuation, technical due diligence, inspection, assessment and planning services for residential, commercial, industrial and agricultural assets.",
+    primaryCta: { label: "Discuss Your Requirement", path: "/contact" },
+    secondaryCta: { label: "Explore Our Services", path: "/services" },
   },
 
-  // Scrolling text band under the hero (short words / service names)
-  marquee: ["Residential", "Commercial", "Space Planning", "Custom Furniture", "Lighting", "Renovation"],
-
-  stats: [
-    { value: "12+", label: "Years of experience" },
-    { value: "450+", label: "Projects completed" },
-    { value: "98%", label: "Client satisfaction" },
-    { value: "25", label: "Design awards" },
+  // Scrolling text band under the hero
+  marquee: [
+    "Property valuation",
+    "Technical due diligence",
+    "Mortgage & LAP valuation",
+    "Project appraisal",
+    "Asset verification",
+    "GIS mapping",
   ],
 
   aboutPreview: {
-    eyebrow: "About the studio",
-    title: "Thoughtful design, delivered with care",
+    eyebrow: "Our philosophy",
+    title: "Trust is the value we uphold",
+    image: "/images/services/property-plans.jpg",
+    imageAlt: "Consultant reviewing a property plan",
     text: [
-      "Atelier Studio is a team of designers, architects and craftspeople who believe a well-designed space quietly improves everyday life.",
-      "We listen first, design second and manage every detail so the finished space feels effortless.",
+      "We believe the trust our partners place in us is the greatest value we can uphold.",
+      "Our work spans property valuation, technical assessment, inspection, project appraisal and asset-related due diligence.",
     ],
-    points: ["Personalised design for every budget", "Transparent pricing and timelines", "Dedicated project manager"],
-    image: "/images/about/about-1.svg",
-    imageAlt: "Designers reviewing material samples in the studio",
-    cta: { label: "Our Story", path: "/about" },
+    points: [
+      "Valuation across residential, commercial, industrial and agricultural property",
+      "Technical due diligence, inspection and field verification",
+      "Reports prepared as per bank and regulatory guidelines",
+    ],
+    cta: { label: "About Our Company", path: "/about" },
   },
 
   servicesPreview: {
     eyebrow: "What we do",
-    title: "Services designed around you",
-    subtitle: "From a single room to a complete building, we offer a full range of design and build services.",
-    count: 3, // how many services to show (taken from servicesConfig.js)
+    title: "Valuation and technical services",
+    subtitle: "Support for property, assets, lending, construction and project decisions.",
+    count: 6, // how many services to show (taken from servicesConfig.js)
+  },
+
+  clientsPreview: {
+    count: 4,
   },
 
   whyChoose: {
-    eyebrow: "Why choose us",
-    title: "A better way to design your space",
-    subtitle: "Four reasons clients trust us with their homes and businesses.",
+    eyebrow: "Our goals",
+    title: "Standards, excellence and quality",
+    subtitle: "The principles that guide our valuation and assessment work.",
     items: [
-      { icon: "pen", title: "Bespoke Design", text: "No templates. Every plan is drawn around your lifestyle and taste." },
-      { icon: "shield", title: "Quality Guaranteed", text: "Premium materials and trusted craftspeople, backed by a 2-year warranty." },
-      { icon: "clock", title: "On-Time Delivery", text: "Clear milestones and weekly updates keep your project on schedule." },
-      { icon: "handshake", title: "One Point of Contact", text: "A single project manager coordinates design, sourcing and installation." },
-    ],
-  },
-
-  galleryPreview: {
-    eyebrow: "Our portfolio",
-    title: "Recent projects",
-    subtitle: "A look at some of the spaces we have recently completed.",
-    count: 6, // how many gallery items to show (taken from galleryConfig.js)
-  },
-
-  testimonials: {
-    eyebrow: "Testimonials",
-    title: "Loved by our clients",
-    subtitle: "Real words from people we have had the pleasure of working with.",
-    items: [
-      {
-        name: "Priya Sharma",
-        role: "Homeowner",
-        quote:
-          "The team understood our taste instantly. Our apartment feels bright, calm and completely ours — and the project finished on time.",
-        rating: 5,
-        image: "/images/testimonials/client-1.svg",
-      },
-      {
-        name: "Rahul Mehta",
-        role: "Café Owner",
-        quote:
-          "They transformed our café into the most talked-about spot in the neighbourhood. Footfall is up and customers love the atmosphere.",
-        rating: 5,
-        image: "/images/testimonials/client-2.svg",
-      },
-      {
-        name: "Ananya Verma",
-        role: "Clinic Director",
-        quote:
-          "Professional, transparent and creative. They kept us informed at every stage and the final result exceeded expectations.",
-        rating: 5,
-        image: "/images/testimonials/client-3.svg",
-      },
+      { icon: "award", title: "Enduring Standards", text: "Set standards of valuation which stand the test of time." },
+      { icon: "bullseye", title: "Valuation Excellence", text: "Strive to achieve the highest level of excellence in asset valuation." },
+      { icon: "handshake", title: "Partner Trust", text: "Uphold the trust placed in us by our partners and stakeholders." },
+      { icon: "check", title: "Quality of Work", text: "Maintain utmost quality in our work." },
     ],
   },
 
   cta: {
-    title: "Ready to transform your space?",
-    text: "Book a free consultation and let us show you what is possible. No obligation, just good ideas.",
-    primaryCta: { label: "Get a Free Quote", path: "/contact" },
+    title: "Need a valuation or technical assessment?",
+    text: "Contact Innoventure Consulting Pvt. Ltd. to discuss your requirement.",
+    primaryCta: { label: "Contact Our Team", path: "/contact" },
     secondaryCta: { label: "Chat on WhatsApp", type: "whatsapp" },
   },
 
   contactPreview: {
     eyebrow: "Get in touch",
-    title: "Let's talk about your project",
-    text: "Visit our studio, call us or send a message — we usually reply within one working day.",
+    title: "Discuss your requirement",
+    text: "Call, email or send us an enquiry about valuation and technical assessment services.",
     cta: { label: "Contact Us", path: "/contact" },
   },
 };

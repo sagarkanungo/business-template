@@ -1,31 +1,35 @@
 import Seo from "../components/Seo/Seo.jsx";
 import Hero from "../components/Hero/Hero.jsx";
-import StatsBar from "../components/StatsBar/StatsBar.jsx";
 import Marquee from "../components/Marquee/Marquee.jsx";
 import SplitSection from "../components/SplitSection/SplitSection.jsx";
 import SectionTitle from "../components/SectionTitle/SectionTitle.jsx";
 import ServiceCard from "../components/ServiceCard/ServiceCard.jsx";
 import FeatureCard from "../components/FeatureCard/FeatureCard.jsx";
-import GalleryCard from "../components/GalleryCard/GalleryCard.jsx";
-import TestimonialCard from "../components/TestimonialCard/TestimonialCard.jsx";
+import PartnerGrid from "../components/PartnerGrid/PartnerGrid.jsx";
 import CTASection from "../components/CTASection/CTASection.jsx";
 import ContactInfo from "../components/ContactInfo/ContactInfo.jsx";
 import Button from "../components/Button/Button.jsx";
 import Icon from "../components/Icon/Icon.jsx";
 import homeConfig from "../config/homeConfig.js";
 import services, { servicesPage } from "../config/servicesConfig.js";
-import galleryItems from "../config/galleryConfig.js";
+import { trustedClients } from "../config/galleryConfig.js";
 import "./Home.css";
 
 function Home() {
-  const { hero, stats, aboutPreview, servicesPreview, whyChoose, galleryPreview, testimonials, cta, contactPreview } =
-    homeConfig;
+  const {
+    hero,
+    aboutPreview,
+    servicesPreview,
+    clientsPreview,
+    whyChoose,
+    cta,
+    contactPreview,
+  } = homeConfig;
 
   return (
     <>
       <Seo page="home" />
       <Hero data={hero} />
-      <StatsBar stats={stats} />
       <Marquee items={homeConfig.marquee} />
 
       <section className="section">
@@ -78,29 +82,18 @@ function Home() {
         </div>
       </section>
 
-      <section className="section">
-        <div className="container">
-          <SectionTitle {...galleryPreview} />
-          <div className="grid grid--3">
-            {galleryItems.slice(0, galleryPreview.count).map((item) => (
-              <GalleryCard key={item.id} item={item} to="/gallery" />
-            ))}
-          </div>
-          <div className="section__footer">
-            <Button to="/gallery" variant="outline">
-              View Full Gallery
-            </Button>
-          </div>
-        </div>
-      </section>
-
       <section className="section section--alt">
         <div className="container">
-          <SectionTitle eyebrow={testimonials.eyebrow} title={testimonials.title} subtitle={testimonials.subtitle} />
-          <div className="grid grid--3">
-            {testimonials.items.map((item) => (
-              <TestimonialCard key={item.name} testimonial={item} />
-            ))}
+          <SectionTitle eyebrow="Trusted by" title="Financial institutions and partners" />
+          <PartnerGrid
+            clients={trustedClients
+              .filter((client) => client.featuredOnHome)
+              .slice(0, clientsPreview.count)}
+          />
+          <div className="section__footer">
+            <Button to="/gallery" variant="outline">
+              View All Clients
+            </Button>
           </div>
         </div>
       </section>

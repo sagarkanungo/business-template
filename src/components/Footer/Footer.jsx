@@ -61,7 +61,15 @@ function Footer() {
             </li>
             <li>
               <Icon name="phone" />
-              <a href={telLink(siteConfig.phone)}>{siteConfig.phone}</a>
+              <span>
+                <a href={telLink(siteConfig.phone)}>{siteConfig.phone}</a>
+                {siteConfig.alternatePhone && (
+                  <>
+                    {" · "}
+                    <a href={telLink(siteConfig.alternatePhone)}>{siteConfig.alternatePhone}</a>
+                  </>
+                )}
+              </span>
             </li>
             <li>
               <Icon name="email" />

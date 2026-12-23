@@ -7,7 +7,7 @@ function Marquee({ items }) {
       {items.map((item) => (
         <li key={item}>
           <span>{item}</span>
-          <i aria-hidden="true">✦</i>
+          <i aria-hidden="true" />
         </li>
       ))}
     </ul>

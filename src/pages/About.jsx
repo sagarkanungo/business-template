@@ -3,14 +3,13 @@ import PageHero from "../components/PageHero/PageHero.jsx";
 import SplitSection from "../components/SplitSection/SplitSection.jsx";
 import SectionTitle from "../components/SectionTitle/SectionTitle.jsx";
 import FeatureCard from "../components/FeatureCard/FeatureCard.jsx";
-import StatsBar from "../components/StatsBar/StatsBar.jsx";
 import CTASection from "../components/CTASection/CTASection.jsx";
 import Icon from "../components/Icon/Icon.jsx";
 import aboutConfig from "../config/aboutConfig.js";
 import "./About.css";
 
 function About() {
-  const { hero, intro, story, mission, vision, values, stats, cta } = aboutConfig;
+  const { hero, intro, story, mission, vision, values, cta } = aboutConfig;
 
   return (
     <>
@@ -66,10 +65,6 @@ function About() {
             ))}
           </div>
         </div>
-      </section>
-
-      <section className="section section--dark about-stats">
-        <StatsBar stats={stats} variant="plain" />
       </section>
 
       <CTASection data={cta} />

@@ -1,6 +1,6 @@
 .marquee {
   overflow: hidden;
-  padding-block: 1.1rem;
+  padding-block: 0.9rem;
   margin-top: clamp(3rem, 7vw, 5rem);
   color: #fff;
   background: var(--primary);
@@ -23,18 +23,21 @@
 .marquee__row li {
   display: flex;
   align-items: center;
-  gap: 1.75rem;
-  padding-right: 1.75rem;
-  font-family: var(--font-heading);
-  font-size: clamp(1.1rem, 2.5vw, 1.6rem);
-  font-style: italic;
+  gap: 1.25rem;
+  padding-right: 1.25rem;
+  font-family: var(--font-body);
+  font-size: clamp(0.95rem, 1.6vw, 1.1rem);
+  font-weight: 600;
+  letter-spacing: 0.01em;
   white-space: nowrap;
 }
 
 .marquee__row i {
-  font-style: normal;
-  font-size: 0.8em;
-  color: color-mix(in srgb, var(--accent) 60%, #fff);
+  width: 5px;
+  height: 5px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--accent);
 }
 
 @keyframes marquee {

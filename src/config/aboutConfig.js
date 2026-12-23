@@ -1,65 +1,58 @@
 /** ABOUT PAGE CONFIG */
 const aboutConfig = {
   hero: {
-    eyebrow: "About us",
-    title: "Design with purpose, built with care",
-    subtitle: "Get to know the people and principles behind every project we create.",
+    eyebrow: "Company profile",
+    title: "Innoventure Consulting Pvt. Ltd.",
+    subtitle: "Property valuation, loss assessment, technical assessment and planning.",
   },
 
   intro: {
     eyebrow: "Who we are",
-    title: "A studio built on listening",
+    title: "Valuation and technical assessment services",
+    image: "/images/services/building-exterior.jpg",
+    imageAlt: "Modern commercial buildings viewed from below",
     text: [
-      "Atelier Studio was founded in 2012 with a simple belief: good design should feel personal. What began as a two-person practice has grown into a multidisciplinary team of designers, architects and project managers.",
-      "Whether it is a compact apartment or a multi-storey office, we bring the same attention to detail, honest communication and respect for your budget.",
+      "Innoventure Consulting Pvt. Ltd. provides property valuation services for residential, commercial, industrial and agricultural properties.",
+      "Our services include technical due diligence, property inspection, mortgage and loan-against-property valuation, project appraisal, asset verification and technical audits.",
     ],
-    image: "/images/about/about-2.svg",
-    imageAlt: "Our design team collaborating around a table",
   },
 
   story: {
-    eyebrow: "Our story",
-    title: "From a small desk to a full studio",
+    eyebrow: "Our philosophy",
+    title: "Trust is the value we uphold",
     paragraphs: [
-      "We started with a single client, a borrowed desk and a lot of curiosity. Word of mouth did the rest — each finished project introduced us to the next.",
-      "Today we work across residential, hospitality and commercial projects, but our approach has never changed: understand the people first, then design the space.",
+      "We believe the trust our partners place in us is the greatest value we can uphold.",
+      "We aim to set standards of valuation that stand the test of time and to achieve the highest level of excellence in asset valuation.",
     ],
   },
 
   mission: {
     icon: "bullseye",
     title: "Our Mission",
-    text: "To create beautiful, functional spaces that improve the way people live and work — delivered with honesty, craft and care.",
+    text: "To set standards of valuation which stand the test of time.",
   },
   vision: {
     icon: "eye",
     title: "Our Vision",
-    text: "To be the most trusted design studio in our region, known for timeless interiors and exceptional client experiences.",
+    text: "To achieve the highest level of excellence in asset valuation.",
   },
 
   values: {
-    eyebrow: "Why choose us",
-    title: "What sets us apart",
+    eyebrow: "Our goals",
+    title: "Trust, standards and quality",
     items: [
-      { icon: "pen", title: "Personal Approach", text: "Every brief begins with a conversation, not a catalogue." },
-      { icon: "award", title: "Award-Winning Craft", text: "Recognised for design excellence and quality execution." },
-      { icon: "users", title: "Experienced Team", text: "Designers, engineers and artisans under one roof." },
-      { icon: "leaf", title: "Sustainable Choices", text: "Responsibly sourced materials wherever possible." },
+      { icon: "handshake", title: "Stakeholder Trust", text: "Uphold the trust of our partners and stakeholders." },
+      { icon: "award", title: "Valuation Standards", text: "Set standards of valuation that stand the test of time." },
+      { icon: "bullseye", title: "Asset Valuation Excellence", text: "Aim for the highest level of excellence in asset valuation." },
+      { icon: "check", title: "Quality of Work", text: "Give utmost quality in our work." },
     ],
   },
 
-  stats: [
-    { value: "12+", label: "Years of experience" },
-    { value: "450+", label: "Projects completed" },
-    { value: "30+", label: "Team members" },
-    { value: "98%", label: "Client satisfaction" },
-  ],
-
   cta: {
-    title: "Let's create something remarkable together",
-    text: "Tell us about your space and we will get back to you with ideas and a clear plan.",
-    primaryCta: { label: "Start Your Project", path: "/contact" },
-    secondaryCta: { label: "See Our Services", path: "/services" },
+    title: "Discuss your valuation requirement",
+    text: "Contact our team to learn more about our property and technical assessment services.",
+    primaryCta: { label: "Contact Us", path: "/contact" },
+    secondaryCta: { label: "View Our Services", path: "/services" },
   },
 };
 

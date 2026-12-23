@@ -25,9 +25,11 @@ function Header() {
     if (!menuOpen) return;
     const onKey = (e) => e.key === "Escape" && setMenuOpen(false);
     document.addEventListener("keydown", onKey);
+    document.documentElement.classList.add("no-scroll");
     document.body.classList.add("no-scroll");
     return () => {
       document.removeEventListener("keydown", onKey);
+      document.documentElement.classList.remove("no-scroll");
       document.body.classList.remove("no-scroll");
     };
   }, [menuOpen]);

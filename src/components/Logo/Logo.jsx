@@ -7,8 +7,11 @@ import "./Logo.css";
 function Logo({ light = false, onClick }) {
   return (
     <Link to="/" className={`logo ${light ? "logo--light" : ""}`} onClick={onClick} aria-label={`${siteConfig.businessName} — home`}>
-      {siteConfig.logo && <img className="logo__img" src={assetUrl(siteConfig.logo)} alt="" width="40" height="40" />}
-      <span className="logo__name">{siteConfig.businessName}</span>
+      {siteConfig.logo ? (
+        <img className="logo__img" src={assetUrl(siteConfig.logo)} alt="" width="140" height="70" />
+      ) : (
+        <span className="logo__name">{siteConfig.brandLabel || siteConfig.businessName}</span>
+      )}
     </Link>
   );
 }

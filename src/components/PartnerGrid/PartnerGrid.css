@@ -1,0 +1,35 @@
+.partner-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 1rem;
+}
+
+.partner-grid__item {
+  display: grid;
+  min-height: 130px;
+  padding: 1rem 1.25rem;
+  place-items: center;
+  gap: 0.75rem;
+  text-align: center;
+  color: var(--primary);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.partner-grid__logo {
+  display: block;
+  width: min(100%, 190px);
+  height: 54px;
+  object-fit: contain;
+}
+
+.partner-grid__logo--dark {
+  padding-inline: 0.25rem;
+  background: var(--primary);
+  border-radius: var(--radius-sm);
+}
+
+.partner-grid__name {
+  font-weight: 600;
+}

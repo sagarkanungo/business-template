@@ -5,43 +5,43 @@
  */
 const siteConfig = {
   // ---------- Identity ----------
-  businessName: "Atelier Studio",
-  tagline: "Interiors designed around the way you live",
+  businessName: "Innoventure Consulting Pvt. Ltd.",
+  brandLabel: "Innoventure",
+  tagline: "Valuation, loss assessment & planning",
   shortDescription:
-    "A boutique interior design studio creating warm, functional and timeless spaces for homes and workplaces.",
-  logo: "/logo/logo.svg", // set to "" to show the business name only
+    "Property valuation, technical due diligence, inspection, assessment and planning services for residential, commercial, industrial and agricultural assets.",
+  logo: "/logo/d2b7aee0-ef1a-482f-8d83-ca3ccaa10b80.png", // set to "" to show the business name only
   url: "https://www.example.com",
 
   // ---------- Contact ----------
-  phone: "+91 98765 43210",
-  whatsapp: "919876543210", // digits only, with country code, no "+"
-  whatsappMessage: "Hello Atelier Studio, I would like to know more about your services.",
-  email: "hello@atelierstudio.example",
-  address: "24 Design District, Vijay Nagar, Indore, Madhya Pradesh 452010, India",
+  phone: "+91 8962355772",
+  whatsapp: "+91 8962355772", // digits only, with country code, no "+"
+  whatsappMessage: "Hello Innoventure Consulting Pvt. Ltd., I would like to enquire about your services.",
+  contactPerson: "Er. Sachin Dewani",
+  email: "consultinginnoventure@gmail.com",
+  alternatePhone: "+91 8871137323",
+  address: "310, 3rd Floor, Vibrant Business Tower, Geeta Bhavan Square, AB Road, Indore",
 
-  hours: [
-    { days: "Monday – Friday", time: "10:00 AM – 7:00 PM" },
-    { days: "Saturday", time: "10:00 AM – 4:00 PM" },
-    { days: "Sunday", time: "Closed" },
-  ],
+  hours: [],
 
-  // Paste the "src" URL from Google Maps > Share > Embed a map. Leave "" for a placeholder.
-  mapEmbedUrl: "",
+  // OpenStreetMap embed centered on the office coordinates.
+  mapEmbedUrl:
+    "https://www.openstreetmap.org/export/embed.html?bbox=75.87895%2C22.71647%2C75.89095%2C22.72447&layer=mapnik&marker=22.720471216255227%2C75.88495247997258",
 
   // ---------- Social links (icon: instagram | facebook | linkedin | youtube | twitter | pinterest | tiktok) ----------
-  social: [
-    { name: "Instagram", icon: "instagram", url: "https://instagram.com/" },
-    { name: "Facebook", icon: "facebook", url: "https://facebook.com/" },
-    { name: "Pinterest", icon: "pinterest", url: "https://pinterest.com/" },
-    { name: "LinkedIn", icon: "linkedin", url: "https://linkedin.com/" },
-  ],
+  social: [],
 
   // ---------- Theme colours (applied as CSS variables at start-up) ----------
   // Optional extra keys: text, muted, light, border, surface
   colors: {
-    primary: "#1E3A34",
-    secondary: "#3F6B5E",
-    accent: "#A9562A",
+    primary: "#293F70",
+    secondary: "#405782",
+    accent: "#967116",
+    text: "#1C2738",
+    muted: "#596579",
+    light: "#F4F6FA",
+    border: "#DDE3EC",
+    surface: "#FFFFFF",
   },
 
   // ---------- Navigation ----------
@@ -49,42 +49,42 @@ const siteConfig = {
     { label: "Home", path: "/" },
     { label: "About", path: "/about" },
     { label: "Services", path: "/services" },
-    { label: "Gallery", path: "/gallery" },
+    { label: "Our Clients", path: "/gallery" },
     { label: "Contact", path: "/contact" },
   ],
-  headerCta: { label: "Get a Quote", path: "/contact" },
+  headerCta: { label: "Request a Valuation", path: "/contact" },
 
   // ---------- Footer ----------
   footer: {
     aboutText:
-      "We design calm, characterful interiors that balance beauty with everyday function — from first sketch to final styling.",
+      "Property valuation and technical assessment services guided by trust, enduring standards and quality of work.",
     servicesLimit: 5, // how many services to list in the footer
   },
 
   // ---------- SEO (one entry per page) ----------
   seo: {
     home: {
-      title: "Atelier Studio | Interior Design & Creative Studio in Indore",
+      title: "Property Valuation & Technical Assessment",
       description:
-        "Atelier Studio is a boutique interior design studio in Indore creating warm, functional homes and workplaces. Book a free consultation today.",
+        "Innoventure Consulting Pvt. Ltd. provides property valuation, technical due diligence, inspections, assessments and planning services.",
     },
     about: {
-      title: "About Us",
+      title: "About Innoventure Consulting",
       description:
-        "Learn about Atelier Studio — our story, mission and the design philosophy behind every project we deliver.",
+        "Learn about Innoventure Consulting Pvt. Ltd., our philosophy, mission and vision for asset valuation.",
     },
     services: {
-      title: "Our Services",
+      title: "Property Valuation & Technical Services",
       description:
-        "Residential and commercial interior design, space planning, custom furniture, lighting and turnkey renovation services.",
+        "Property valuation, due diligence, inspection, mortgage and LAP valuation, project appraisal, asset verification, GIS mapping and technical audit services.",
     },
     gallery: {
-      title: "Project Gallery",
-      description: "Browse our portfolio of living rooms, bedrooms, kitchens and commercial interiors.",
+      title: "Our Clients",
+      description: "Organizations listed as trusted by Innoventure Consulting Pvt. Ltd.",
     },
     contact: {
       title: "Contact Us",
-      description: "Get in touch with Atelier Studio for a free consultation. Call, WhatsApp, email or send an enquiry.",
+      description: "Contact Innoventure Consulting Pvt. Ltd. about property valuation and technical assessment services.",
     },
     notFound: {
       title: "Page Not Found",

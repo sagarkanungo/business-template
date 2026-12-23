@@ -6,15 +6,15 @@
 */
 :root {
   /* Brand (overridden by siteConfig.colors) */
-  --primary: #1e3a34;
-  --secondary: #3f6b5e;
-  --accent: #a9562a;
+  --primary: #293f70;
+  --secondary: #405782;
+  --accent: #967116;
 
   /* Neutrals */
-  --text: #17221f;
-  --muted: #5b6761;
-  --light: #f6f2ec;
-  --border: #e5ded3;
+  --text: #1c2738;
+  --muted: #596579;
+  --light: #f4f6fa;
+  --border: #dde3ec;
   --surface: #ffffff;
 
   /* Derived shades (auto-generated from brand colours) */
@@ -26,18 +26,18 @@
 
   /* Typography — fonts are loaded in index.html (Google Fonts); change both places to swap them */
   --font-body: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
-  --font-heading: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-heading: var(--font-body);
 
   /* Shape and depth */
-  --radius-sm: 8px;
-  --radius: 14px;
-  --radius-lg: 22px;
-  --shadow-sm: 0 1px 3px rgb(23 34 31 / 8%);
-  --shadow: 0 10px 30px rgb(23 34 31 / 8%);
-  --shadow-lg: 0 24px 60px rgb(23 34 31 / 14%);
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 3px rgb(28 39 56 / 8%);
+  --shadow: 0 10px 30px rgb(28 39 56 / 8%);
+  --shadow-lg: 0 24px 60px rgb(28 39 56 / 14%);
 
   /* Layout */
-  --container: 1180px;
+  --container: 1440px;
   --gutter: 1.25rem;
   --header-height: 70px;
   --section-space: clamp(3.5rem, 8vw, 6.5rem);

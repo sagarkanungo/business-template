@@ -1,5 +1,9 @@
-body.no-scroll {
+html.no-scroll {
   overflow: hidden;
+}
+
+body.no-scroll {
+  overflow: clip;
 }
 
 .header {
@@ -25,7 +29,7 @@ body.no-scroll {
   height: var(--header-height);
 }
 
-/* ----- Mobile: hamburger + slide-down panel ----- */
+/* ----- Mobile: hamburger + viewport-fixed slide-down panel ----- */
 .header__toggle {
   display: inline-grid;
   place-items: center;
@@ -39,7 +43,7 @@ body.no-scroll {
 }
 
 .header__nav {
-  position: absolute;
+  position: fixed;
   top: var(--header-height);
   left: 0;
   right: 0;
@@ -47,6 +51,7 @@ body.no-scroll {
   flex-direction: column;
   gap: 1rem;
   max-height: calc(100vh - var(--header-height));
+  max-height: calc(100dvh - var(--header-height));
   padding: 0 var(--gutter);
   overflow-y: auto;
   visibility: hidden;

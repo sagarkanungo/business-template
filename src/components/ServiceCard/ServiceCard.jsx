@@ -7,8 +7,10 @@ import "./ServiceCard.css";
 function ServiceCard({ service, ctaLabel = "Enquire now" }) {
   return (
     <article className="service-card reveal">
-      <div className="service-card__media">
-        <img src={assetUrl(service.image)} alt={service.title} width="800" height="600" loading="lazy" decoding="async" />
+      <div className={`service-card__media ${service.image ? "" : "service-card__media--icon"}`}>
+        {service.image && (
+          <img src={assetUrl(service.image)} alt={service.title} width="800" height="600" loading="lazy" decoding="async" />
+        )}
         <span className="service-card__icon">
           <Icon name={service.icon} />
         </span>

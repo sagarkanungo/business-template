@@ -1,48 +1,79 @@
 .hero {
   position: relative;
   overflow: hidden;
-  padding-block: 2.5rem 4.5rem;
+  padding-block: clamp(4rem, 9vw, 7rem);
   background: linear-gradient(180deg, var(--light) 0%, #fff 100%);
 }
 
-.hero::before {
-  content: "";
-  position: absolute;
-  top: -18%;
-  right: -12%;
-  width: 60vw;
-  max-width: 640px;
-  aspect-ratio: 1;
-  background: var(--accent-soft);
-  border-radius: 50%;
+.hero--background {
+  color: #fff;
+  background-color: #111820;
+  background-image:
+    linear-gradient(90deg, rgb(5 8 13 / 82%) 0%, rgb(5 8 13 / 72%) 52%, rgb(5 8 13 / 58%) 100%),
+    var(--hero-background-image);
+  background-position: center;
+  background-size: cover;
 }
 
 .hero__inner {
   position: relative;
+  z-index: 1;
   display: grid;
   gap: 2.5rem;
 }
 
+.hero__content {
+  max-width: 760px;
+}
+
 .hero__title {
-  margin-bottom: 1.1rem;
+  margin-bottom: 1rem;
+  font-family: var(--font-body);
+  font-size: clamp(1.9rem, 3.5vw, 2.85rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.hero--background .hero__title {
+  color: #fff;
 }
 
 .hero__highlight {
   color: var(--accent);
-  font-style: italic;
+  font-style: normal;
+}
+
+.hero--background .hero__highlight,
+.hero--background .eyebrow {
+  color: #f0c24b;
 }
 
 .hero__text {
-  max-width: 52ch;
-  margin-bottom: 1.75rem;
-  font-size: 1.08rem;
+  max-width: 58ch;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
   color: var(--muted);
+}
+
+.hero--background .hero__text {
+  color: rgb(255 255 255 / 88%);
 }
 
 .hero__actions {
   display: flex;
   flex-direction: column;
   gap: 0.8rem;
+}
+
+.hero--background .btn--outline {
+  color: #fff;
+  border-color: rgb(255 255 255 / 70%);
+}
+
+.hero--background .btn--outline:hover {
+  color: var(--primary);
+  background: #fff;
+  border-color: #fff;
 }
 
 .hero__media {
@@ -54,7 +85,6 @@
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
 }
 
 .hero__trust {
@@ -103,13 +133,14 @@
 }
 
 @media (min-width: 1024px) {
-  .hero {
-    padding-block: 4.5rem 6.5rem;
-  }
   .hero__inner {
     grid-template-columns: 1.05fr 0.95fr;
     align-items: center;
     gap: 4rem;
+  }
+  .hero__inner--text-only {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 960px;
   }
   .hero__media img {
     aspect-ratio: 5 / 6;
@@ -118,75 +149,4 @@
     left: -2rem;
     bottom: 2.5rem;
   }
-}
-
-/* ----- Motion ----- */
-.hero::before {
-  animation: drift 14s ease-in-out infinite;
-}
-
-.hero__content > * {
-  animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
-}
-.hero__content > :nth-child(1) { animation-delay: 0.1s; }
-.hero__content > :nth-child(2) { animation-delay: 0.25s; }
-.hero__content > :nth-child(3) { animation-delay: 0.4s; }
-.hero__content > :nth-child(4) { animation-delay: 0.55s; }
-
-.hero__media {
-  animation: hero-media 1s cubic-bezier(0.2, 0.7, 0.2, 1) 0.2s both;
-}
-.hero__media img {
-  animation: slow-zoom 18s ease-in-out infinite alternate;
-}
-.hero__media {
-  overflow: visible;
-}
-.hero__media::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-radius: var(--radius-lg);
-  background: var(--accent);
-  transform: translate(14px, 14px);
-  opacity: 0.18;
-}
-.hero__trust {
-  animation: float 5s ease-in-out 1s infinite;
-}
-
-.hero__highlight {
-  padding-bottom: 0.04em;
-  background: linear-gradient(color-mix(in srgb, var(--accent) 35%, transparent), color-mix(in srgb, var(--accent) 35%, transparent)) no-repeat 0 96% / 100% 0.1em;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-  animation: underline 0.9s ease-out 0.9s both;
-}
-
-@keyframes hero-media {
-  from { opacity: 0; transform: translateY(30px) scale(0.96); }
-  to { opacity: 1; transform: none; }
-}
-@keyframes slow-zoom {
-  to { transform: scale(1.06); }
-}
-@keyframes underline {
-  from { background-size: 0 0.1em; }
-  to { background-size: 100% 0.1em; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hero::before,
-  .hero__content > *,
-  .hero__media,
-  .hero__media img,
-  .hero__trust,
-  .hero__highlight {
-    animation: none;
-  }
-}
-
-.hero__media {
-  isolation: isolate;
 }

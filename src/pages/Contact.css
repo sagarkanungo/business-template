@@ -76,12 +76,11 @@
 }
 
 .form-field input,
-.form-field select,
 .form-field textarea {
   width: 100%;
   padding: 0.8rem 1rem;
   background: #fff;
-  border: 1px solid #c9c1b4;
+  border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   transition: border-color var(--transition), box-shadow var(--transition);
 }
@@ -91,7 +90,6 @@
 }
 
 .form-field input:focus,
-.form-field select:focus,
 .form-field textarea:focus {
   outline: 0;
   border-color: var(--accent);

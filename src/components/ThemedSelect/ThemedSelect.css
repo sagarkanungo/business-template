@@ -1,0 +1,105 @@
+.themed-select {
+  position: relative;
+}
+
+.themed-select__trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  min-height: 3.4rem;
+  padding: 0.8rem 1rem;
+  text-align: left;
+  color: var(--text);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.themed-select__trigger.is-placeholder {
+  color: var(--muted);
+}
+
+.themed-select__trigger:hover,
+.themed-select__trigger.is-open {
+  border-color: var(--accent);
+}
+
+.themed-select__trigger:focus {
+  outline: 0;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.themed-select__chevron {
+  flex: none;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin: -0.25rem 0.15rem 0 0;
+  border-right: 2px solid var(--primary);
+  border-bottom: 2px solid var(--primary);
+  transform: rotate(45deg);
+  transition: transform var(--transition);
+}
+
+.themed-select__trigger.is-open .themed-select__chevron {
+  margin-top: 0.35rem;
+  transform: rotate(225deg);
+}
+
+.themed-select__listbox {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 0.4rem);
+  right: 0;
+  left: 0;
+  max-height: 18rem;
+  margin: 0;
+  padding: 0.35rem;
+  overflow-y: auto;
+  color: var(--text);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  list-style: none;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--accent) var(--light);
+}
+
+.themed-select__listbox[hidden] {
+  display: none;
+}
+
+.themed-select__option {
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: color var(--transition), background var(--transition);
+}
+
+.themed-select__option:hover,
+.themed-select__option[data-active="true"] {
+  color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.themed-select__option[aria-selected="true"] {
+  font-weight: 700;
+}
+
+.themed-select__option[aria-selected="true"]::after {
+  content: "✓";
+  float: right;
+  color: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .themed-select__trigger,
+  .themed-select__chevron,
+  .themed-select__option {
+    transition: none;
+  }
+}

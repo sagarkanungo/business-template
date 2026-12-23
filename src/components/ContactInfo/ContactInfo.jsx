@@ -6,7 +6,11 @@ import "./ContactInfo.css";
 /** Cards for phone, WhatsApp, email and address — all taken from siteConfig.js. */
 function ContactInfo({ columns = 1 }) {
   const items = [
+    { icon: "users", label: "Contact person", value: siteConfig.contactPerson },
     { icon: "phone", label: "Call us", value: siteConfig.phone, href: telLink(siteConfig.phone) },
+    ...(siteConfig.alternatePhone
+      ? [{ icon: "phone", label: "Alternate number", value: siteConfig.alternatePhone, href: telLink(siteConfig.alternatePhone) }]
+      : []),
     {
       icon: "whatsapp",
       label: "WhatsApp",

@@ -2,26 +2,26 @@
 const contactConfig = {
   hero: {
     eyebrow: "Contact",
-    title: "Let's start a conversation",
-    subtitle: "Tell us about your project — we reply within one working day.",
+    title: "Contact Innoventure Consulting",
+    subtitle: "Reach out to discuss property valuation and technical assessment services.",
   },
   info: {
     title: "Get in touch",
-    text: "Prefer to talk? Call or message us directly using the details below.",
+    text: "Call, email or visit our Indore office using the details below.",
   },
   hoursTitle: "Business Hours",
   form: {
     title: "Send an enquiry",
-    text: "Fill in the form and your enquiry will open in WhatsApp, ready to send.",
+    text: "Send your service enquiry to our team by WhatsApp or email.",
     serviceLabel: "Service interested in",
     servicePlaceholder: "Select a service",
-    messagePlaceholder: "Tell us briefly about your requirement…",
+    messagePlaceholder: "Tell us about your valuation or technical assessment requirement…",
     whatsappButton: "Send via WhatsApp",
     emailButton: "Send via Email",
     emailSubject: "New website enquiry",
   },
   mapTitle: "Find us",
-  mapPlaceholder: "Map placeholder — add your Google Maps embed link in src/config/siteConfig.js",
+  mapPlaceholder: "Location map coming soon.",
 };
 
 export default contactConfig;

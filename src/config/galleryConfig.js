@@ -1,32 +1,68 @@
-/**
- * GALLERY CONFIG — replace image / title / category here.
- * Filter buttons on the Gallery page are generated automatically from the categories used below.
- */
-export const galleryItems = [
-  { id: 1, title: "Sunlit Family Lounge", category: "Living Rooms", image: "/images/gallery/gallery-1.svg", alt: "Bright family living room with a green sofa" },
-  { id: 2, title: "Quiet Retreat Suite", category: "Bedrooms", image: "/images/gallery/gallery-2.svg", alt: "Calm bedroom with soft neutral tones" },
-  { id: 3, title: "Terracotta Kitchen", category: "Kitchens", image: "/images/gallery/gallery-3.svg", alt: "Modern kitchen with terracotta accents" },
-  { id: 4, title: "Studio Café", category: "Commercial", image: "/images/gallery/gallery-4.svg", alt: "Contemporary café interior" },
-  { id: 5, title: "Garden View Living", category: "Living Rooms", image: "/images/gallery/gallery-5.svg", alt: "Living room with a large garden window" },
-  { id: 6, title: "Layered Neutrals", category: "Bedrooms", image: "/images/gallery/gallery-6.svg", alt: "Bedroom with layered neutral textiles" },
-  { id: 7, title: "Open-Plan Cooking", category: "Kitchens", image: "/images/gallery/gallery-7.svg", alt: "Open-plan kitchen and dining area" },
-  { id: 8, title: "Creative Workspace", category: "Commercial", image: "/images/gallery/gallery-8.svg", alt: "Modern office with warm wood finishes" },
-  { id: 9, title: "Evening Lounge", category: "Living Rooms", image: "/images/gallery/gallery-9.svg", alt: "Cosy living room lit for the evening" },
+/** Organizations listed as trusted by Innoventure Consulting Pvt. Ltd. */
+export const trustedClients = [
+  {
+    name: "Aavas Financiers Ltd.",
+    logo: "/images/clients/aavas.png",
+    featuredOnHome: true,
+  },
+  {
+    name: "Aadhar Housing Finance Ltd.",
+    logo: "/images/clients/aadhar.png",
+    featuredOnHome: true,
+  },
+  {
+    name: "Piramal Capital & Housing Finance Ltd.",
+    logo: "/images/clients/piramal.png",
+    featuredOnHome: true,
+  },
+  { name: "Sundaram Home Finance Ltd.", logo: "/images/clients/sundaram.png" },
+  {
+    name: "Cholamandalam Home Finance Ltd.",
+    logo: "/images/clients/cholamandalam.svg",
+  },
+  {
+    name: "Unity Small Finance Bank Ltd.",
+    logo: "/images/clients/unity-icon.png",
+  },
+  {
+    name: "Hero FinCorp Ltd.",
+    logo: "/images/clients/hero-fincorp.webp",
+    logoBackground: "dark",
+  },
+  {
+    name: "IIFL Samasta Finance Ltd.",
+    logo: "/images/clients/iifl-samasta.png",
+  },
+  { name: "Motilal Oswal Home Finance Ltd." },
+  {
+    name: "Shubham Housing Development Finance Company Ltd.",
+    logo: "/images/clients/shubham.svg",
+  },
+  {
+    name: "Tyger Home Finance (formerly Adani Housing Finance)",
+    logo: "/images/clients/tyger-home-finance.png",
+    featuredOnHome: true,
+  },
+  {
+    name: "ICICI Home Finance Company Ltd.",
+    logo: "/images/clients/icici-home-finance.png",
+  },
+  {
+    name: "Punjab National Bank (PNB)",
+    logo: "/images/clients/pnb.png",
+  },
 ];
 
 export const galleryPage = {
   hero: {
-    eyebrow: "Portfolio",
-    title: "Our work, up close",
-    subtitle: "A selection of homes and workplaces we have designed and delivered.",
+    eyebrow: "Trusted by",
+    title: "Financial institutions and partners",
+    subtitle: "Organizations listed in the Innoventure Consulting company profile.",
   },
-  allLabel: "All",
   cta: {
-    title: "Love what you see?",
-    text: "Let's design a space you will love just as much.",
-    primaryCta: { label: "Start Your Project", path: "/contact" },
+    title: "Looking for valuation or assessment support?",
+    text: "Contact our team to discuss your requirement.",
+    primaryCta: { label: "Contact Us", path: "/contact" },
     secondaryCta: { label: "Chat on WhatsApp", type: "whatsapp" },
   },
 };
-
-export default galleryItems;

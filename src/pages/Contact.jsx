@@ -5,6 +5,7 @@ import PageHero from "../components/PageHero/PageHero.jsx";
 import ContactInfo from "../components/ContactInfo/ContactInfo.jsx";
 import Button from "../components/Button/Button.jsx";
 import Icon from "../components/Icon/Icon.jsx";
+import ThemedSelect from "../components/ThemedSelect/ThemedSelect.jsx";
 import siteConfig from "../config/siteConfig.js";
 import contactConfig from "../config/contactConfig.js";
 import services from "../config/servicesConfig.js";
@@ -12,6 +13,10 @@ import { mailLink, whatsappLink } from "../utils/helpers.js";
 import "./Contact.css";
 
 const emptyForm = { name: "", phone: "", email: "", service: "", message: "" };
+const serviceOptions = services.map((service) => ({
+  value: service.id,
+  label: service.title,
+}));
 
 /** Builds a plain-text enquiry from the form values. */
 function buildMessage(form) {
@@ -64,19 +69,21 @@ function Contact() {
             <p>{info.text}</p>
             <ContactInfo />
 
-            <div className="contact__hours reveal">
-              <h3>
-                <Icon name="clock" /> {hoursTitle}
-              </h3>
-              <dl>
-                {siteConfig.hours.map((row) => (
-                  <div key={row.days}>
-                    <dt>{row.days}</dt>
-                    <dd>{row.time}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
+            {siteConfig.hours.length > 0 && (
+              <div className="contact__hours reveal">
+                <h3>
+                  <Icon name="clock" /> {hoursTitle}
+                </h3>
+                <dl>
+                  {siteConfig.hours.map((row) => (
+                    <div key={row.days}>
+                      <dt>{row.days}</dt>
+                      <dd>{row.time}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            )}
           </div>
 
           <form className="contact__form reveal reveal--right" ref={formRef} onSubmit={handleWhatsApp}>
@@ -101,14 +108,16 @@ function Contact() {
 
             <div className="form-field">
               <label htmlFor="service">{text.serviceLabel}</label>
-              <select id="service" name="service" value={form.service} onChange={handleChange}>
-                <option value="">{text.servicePlaceholder}</option>
-                {services.map((service) => (
-                  <option key={service.id} value={service.id}>
-                    {service.title}
-                  </option>
-                ))}
-              </select>
+              <ThemedSelect
+                id="service"
+                name="service"
+                value={form.service}
+                options={serviceOptions}
+                placeholder={text.servicePlaceholder}
+                onChange={(service) =>
+                  setFields((current) => ({ ...current, service }))
+                }
+              />
             </div>
 
             <div className="form-field">
