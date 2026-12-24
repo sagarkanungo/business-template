@@ -26,6 +26,56 @@ const aboutConfig = {
     ],
   },
 
+  director: {
+    eyebrow: "Our leadership",
+    title: "Leadership at Innoventure",
+    image: "/images/about/Professional Executive Office Portrait.png",
+    imageAlt: "Portrait of Sachin Dewani",
+    name: "Sachin Dewani",
+    designation: "Director",
+    intro: "Leadership that guides our commitment to trusted valuation and assessment services.",
+    bio: "Sachin Dewani is a civil engineer with a master's degree in Real Estate Valuation. His work spans property and mortgage valuation, NPA and insolvency assignments, project appraisals for financial institutions and corporate clients, and municipal and town-planning projects.",
+  },
+
+  credentials: {
+    visible: false,
+    eyebrow: "Qualifications & credentials",
+    title: "Professional qualifications",
+    subtitle: "Academic qualifications and valuation credentials held by our director.",
+    certificates: [
+      {
+        title: "Approved Valuer — Immovable Property",
+        issuer: "Institution of Valuers · Issued 15 July 2021",
+        image: "/images/about/Screenshot 2026-12-24 141234.png",
+        imageAlt: "Institution of Valuers Approved Valuer certificate for Sachin Dewani",
+      },
+      {
+        title: "B.Tech. Civil Engineering",
+        issuer: "Sikkim Manipal Institute of Technology · 2016",
+        image: "/images/about/Screenshot 2026-12-24 141409.png",
+        imageAlt: "Bachelor of Technology in Civil Engineering degree certificate for Sachin Dewani",
+      },
+      {
+        title: "M.Sc. Real Estate Valuation",
+        issuer: "Annamalai University · First Class, 2019",
+        image: "/images/about/Screenshot 2026-12-24 141608.png",
+        imageAlt: "Master of Science in Real Estate Valuation degree certificate for Sachin Dewani",
+      },
+    ],
+    registrations: [
+      {
+        icon: "building",
+        title: "Certificate of Incorporation",
+        text: "Company incorporated under the Companies Act, 2013.",
+      },
+      {
+        icon: "check",
+        title: "GST Registration",
+        text: "The company is registered for GST.",
+      },
+    ],
+  },
+
   mission: {
     icon: "bullseye",
     title: "Our Mission",

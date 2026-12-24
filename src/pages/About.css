@@ -11,6 +11,155 @@
   margin-bottom: 0;
 }
 
+.about-leadership {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.about-leadership__portrait {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  min-height: 320px;
+  aspect-ratio: 4 / 3;
+  place-items: center;
+  background: var(--light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+.about-leadership__portrait img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.about-leadership__portrait--placeholder {
+  color: #fff;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+.about-leadership__portrait--placeholder::before {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: 50%;
+  content: "";
+  transform: translate(35%, -30%);
+}
+
+.about-leadership__portrait-placeholder {
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  gap: 0.8rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgb(255 255 255 / 82%);
+}
+
+.about-leadership__portrait-icon {
+  display: grid;
+  width: 104px;
+  height: 104px;
+  place-items: center;
+  font-size: 2rem;
+  color: #fff;
+  background: rgb(255 255 255 / 10%);
+  border: 1px solid rgb(255 255 255 / 28%);
+  border-radius: 50%;
+}
+
+.about-leadership__intro,
+.about-leadership__bio {
+  color: var(--muted);
+}
+
+.about-leadership__identity {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.about-leadership__identity h3 {
+  margin-bottom: 0.25rem;
+}
+
+.about-leadership__identity p {
+  margin: 0;
+  font-weight: 600;
+  color: var(--accent-dark);
+}
+
+.about-leadership__bio {
+  margin-top: 1rem;
+}
+
+.about-leadership__actions {
+  margin-top: 1.5rem;
+}
+
+.about-credentials__group-title {
+  margin: 2.5rem 0 1.25rem;
+}
+
+.about-certificate {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.about-certificate:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.about-certificate__preview {
+  display: grid;
+  height: 320px;
+  padding: 1rem;
+  place-items: center;
+  background: var(--light);
+  border-bottom: 1px solid var(--border);
+}
+
+.about-certificate__preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.about-certificate__body {
+  flex: 1;
+  padding: 1.25rem;
+}
+
+.about-certificate__body h3 {
+  font-size: 1.1rem;
+}
+
+.about-certificate__body p {
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.about-certificate__body a {
+  font-weight: 600;
+  color: var(--accent-dark);
+}
+
 .about-card {
   padding: 2rem;
   background: var(--primary-soft);
@@ -41,6 +190,11 @@
 @media (min-width: 1024px) {
   .about-story {
     grid-template-columns: 1fr 1.3fr;
+    gap: 5rem;
+  }
+
+  .about-leadership {
+    grid-template-columns: 1fr 1fr;
     gap: 5rem;
   }
 }

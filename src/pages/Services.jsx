@@ -18,8 +18,14 @@ function Services() {
         <div className="container">
           <SectionTitle eyebrow={grid.eyebrow} title={grid.title} subtitle={grid.subtitle} />
           <div className="grid grid--3">
-            {services.map((service) => (
-              <ServiceCard key={service.id} service={service} ctaLabel={grid.cardCta} />
+            {services.map((service, index) => (
+              <ServiceCard
+                key={service.id}
+                service={service}
+                ctaLabel={grid.cardCta}
+                showImage={false}
+                index={index}
+              />
             ))}
           </div>
         </div>
